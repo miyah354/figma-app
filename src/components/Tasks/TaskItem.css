@@ -1,0 +1,147 @@
+.task-item {
+  background: var(--secondary-bg);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.task-item.completed {
+  opacity: 0.7;
+}
+
+.task-item-left {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.checkbox-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.check-icon {
+  font-size: 24px;
+}
+
+.check-icon.completed {
+  color: var(--accent);
+}
+
+.task-content {
+  flex-grow: 1;
+}
+
+.task-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin: 0 0 12px 0;
+}
+
+.task-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.date {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.category {
+  background: var(--accent);
+  color: var(--text-main);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.priority-flag {
+  font-size: 16px;
+}
+
+.task-item-right {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.icon-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent);
+}
+
+/* Mobile Styles */
+@media (max-width: 480px) {
+  .task-item {
+    padding: 12px;
+  }
+
+  .task-item-left {
+    gap: 12px;
+    flex: 1 1 100%;
+  }
+
+  .task-content h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .description {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .task-meta {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .icon-button {
+    padding: 6px;
+  }
+
+  .check-icon {
+    font-size: 20px;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 360px) {
+  .task-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .task-item-right {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: 8px;
+  }
+}

@@ -1,0 +1,42 @@
+.menu-button {
+  position: absolute !important;
+  top: 16px;
+  left: 16px;
+  z-index: 100;
+}
+
+.menu-drawer {
+  background-color: var(--secondary-bg) !important;
+  color: var(--text-main) !important;
+  width: 250px;
+}
+
+.menu-list {
+  padding-top: 16px !important;
+}
+
+.menu-list .MuiListItem-root {
+  padding: 12px 24px;
+  color: var(--text-main);
+}
+
+.menu-list .MuiListItem-root:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-icon {
+  color: var(--text-main) !important;
+  min-width: 40px !important;
+}
+
+/* Mobile Styles */
+@media (max-width: 480px) {
+  .menu-button {
+    top: 12px;
+    left: 12px;
+  }
+
+  .menu-drawer {
+    width: 240px;
+  }
+}

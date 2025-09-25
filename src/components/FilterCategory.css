@@ -1,0 +1,13 @@
+.filter-category {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 2em;
+}
+
+.filter-category p {
+  background: var(--accent);
+  color: var(--text-main);
+  border-radius: var(--border-radius);
+  padding: 0.5em 1em;
+  cursor: pointer;
+}
